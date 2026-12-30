@@ -6,6 +6,8 @@
 
 **Enterprise applications · CRM engineering · backend systems · purposeful automation**
 
+[**Portfolio**](https://komaraudaykiran.github.io/portfolio/) · [**Dynamics 365 lab**](https://komaraudaykiran.github.io/portfolio/#lab) · [**Project demos**](#selected-projects)
+
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_Projects-182338?style=flat-square&logo=github&logoColor=white)](https://github.com/KOMARAUDAYKIRAN?tab=repositories)
 [![NovaCRM](https://img.shields.io/badge/Featured-NovaCRM-1768ac?style=flat-square)](https://github.com/KOMARAUDAYKIRAN/NovaCRM)
 [![Profile views](https://komarev.com/ghpvc/?username=KOMARAUDAYKIRAN&style=flat-square&color=1778a8)](https://github.com/KOMARAUDAYKIRAN)
@@ -61,17 +63,20 @@ The Microsoft business-applications ecosystem is where I'm building my specialis
 
 ## Selected projects
 
-These are real repositories from my GitHub account. Their descriptions distinguish implemented development work from prototypes and learning projects.
+Select a project to open the public preview. The source links lead to the original implementations. Use fictional data in the interactive demos.
 
-| Project | Engineering focus | Repository |
+| Project | What you can try | Code |
 |:--|:--|:--|
-| **NovaCRM** | CRM development project with an **ASP.NET Core / C# backend**, React/TypeScript frontend, PostgreSQL, and an optional **Dataverse preview integration**. Production-readiness work is ongoing. | [Explore NovaCRM](https://github.com/KOMARAUDAYKIRAN/NovaCRM) |
-| **AgriGro E-commerce** | E-commerce web application project; explore the repository for its current implementation and deployment status. | [Explore AgriGro](https://github.com/KOMARAUDAYKIRAN/E-commerce-AgriGro-Website-Project) |
-| **.NET Full Stack + Python Practice** | Documented collection of frontend, responsive UI, backend fundamentals, and hands-on training exercises. | [Explore practice work](https://github.com/KOMARAUDAYKIRAN/UdayKiranKomara_.NetFSD_upGrad_B4_Python) |
-| **IT Incident Auto-Triage & Tracker** | Python-based incident classification, severity assignment, **mock** ticket integrations, and an HTML reporting dashboard. | [Explore tracker](https://github.com/KOMARAUDAYKIRAN/Batch7_UdayKiranKomara_IT_IncidentAutoTriageTracker) |
-| **Credit Card Fraud Detection** | Python machine-learning classification project exploring imbalanced transaction data and fraud-detection models. | [Explore ML project](https://github.com/KOMARAUDAYKIRAN/Credit-Card-Fraud-Detection) |
-
-<sub>For detailed implementation, setup instructions, limitations, and current status, see each repository's source and documentation. No unverified live demos are claimed here.</sub>
+| [NovaCRM](https://komaraudaykiran.github.io/NovaCRM/) | Move a sample deal through the pipeline and track revenue. | [Source](https://github.com/KOMARAUDAYKIRAN/NovaCRM) |
+| [Employee Management System](https://komaraudaykiran.github.io/Employee_Management_System_MP2/) | Manage fictional employee records in browser storage. The .NET API runs separately. | [Source](https://github.com/KOMARAUDAYKIRAN/Employee_Management_System_MP2/tree/live) |
+| [AgriGro](https://komaraudaykiran.github.io/E-commerce-AgriGro-Website-Project/) | Explore the agricultural marketplace showcase. | [Source](https://github.com/KOMARAUDAYKIRAN/E-commerce-AgriGro-Website-Project) |
+| [IT incident triage](https://komaraudaykiran.github.io/Batch7_UdayKiranKomara_IT_IncidentAutoTriageTracker/) | Classify a support request and filter simulated tickets. | [Source](https://github.com/KOMARAUDAYKIRAN/Batch7_UdayKiranKomara_IT_IncidentAutoTriageTracker) |
+| [Employee dashboard](https://komaraudaykiran.github.io/UdayKiranKomara_.NetFSD_upGrad_B4_Python/) | Try a Bootstrap dashboard with sample data. | [Source](https://github.com/KOMARAUDAYKIRAN/UdayKiranKomara_.NetFSD_upGrad_B4_Python) |
+| [Weather forecast](https://komaraudaykiran.github.io/Weather_Forecast_Web_Application/) | Look up current conditions and a five-day forecast. | [Source](https://github.com/KOMARAUDAYKIRAN/Weather_Forecast_Web_Application) |
+| [Playto community feed](https://komaraudaykiran.github.io/portfolio/playto/) | Vote and reply in a local feed. | [Source](https://github.com/KOMARAUDAYKIRAN/playto-community-feed) |
+| [Fraud detection](https://komaraudaykiran.github.io/Credit-Card-Fraud-Detection/) | Compare precision, recall and F1 from six notebook runs. | [Source](https://github.com/KOMARAUDAYKIRAN/Credit-Card-Fraud-Detection) |
+| [Digital voting machine](https://komaraudaykiran.github.io/Digital-Voting-Machine/) | Step through a simulation of four Verilog counters. | [Source](https://github.com/KOMARAUDAYKIRAN/Digital-Voting-Machine) |
+| [Restaurant menu](https://komaraudaykiran.github.io/Whether-/) | Filter a menu by category. | [Source](https://github.com/KOMARAUDAYKIRAN/Whether-) |
 
 ## How I think as an engineer
 
@@ -99,19 +104,6 @@ var uday = new Developer(
     new[] { "CRM Engineering", "Backend Systems", "Automation" }
 );
 ```
-
-## GitHub activity
-
-<div align="center">
-  <a href="https://github.com/KOMARAUDAYKIRAN?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api?username=KOMARAUDAYKIRAN&show_icons=true&hide_border=true&theme=transparent" alt="GitHub account statistics, when the external statistics service is available" height="165" />
-  </a>
-  <a href="https://github.com/KOMARAUDAYKIRAN?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KOMARAUDAYKIRAN&layout=compact&hide_border=true&theme=transparent" alt="Repository language breakdown, when the external statistics service is available" height="165" />
-  </a>
-</div>
-
-<sub>Widgets are generated from public GitHub data by an external service and may occasionally be unavailable. Language breakdown is based on repository code, not a measure of proficiency.</sub>
 
 ## What I'm building toward
 
